@@ -1,10 +1,17 @@
 # ByteMatrix AI
 
-ByteMatrix is an AI chatbot built in Python using the Hugging Face API. It takes user prompts and generates responses using a hosted AI model.
+ByteMatrix is an AI chatbot built with Python, Streamlit, and the Hugging Face Inference API. Users enter their Hugging Face token, choose a model (Mistral, Llama, Phi-3, or Qwen), and chat with streaming responses.
 
 ## Tech Stack
 - Python
-- Hugging Face API
+- Streamlit
+- Hugging Face Inference API
+
+## Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
 ## About
 Built by Sumanayani Paladugu, final-year B.Tech IT student at Bapatla Engineering College and AWS Certified Cloud Practitioner.
